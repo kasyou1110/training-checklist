@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="description" content="トレーニングチェックリスト PWA" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <title>トレーニングチェックリスト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>トレーニングチェックリスト</h1>
+      <div class="header-actions">
+        <span id="progress-text">0 / 0</span>
+        <button id="reset-btn" title="リセット">↺</button>
+      </div>
+    </header>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <main>
+      <div class="add-form">
+        <input type="text" id="new-item-input" placeholder="新しいトレーニングを追加..." maxlength="80" />
+        <button id="add-btn">追加</button>
+      </div>
+
+      <ul id="checklist"></ul>
+
+      <p class="empty-state" id="empty-state">チェックリストが空です。<br>トレーニングを追加してください。</p>
+    </main>
+
+    <div id="install-banner" class="install-banner hidden">
+      <span>ホーム画面に追加できます</span>
+      <button id="install-btn">インストール</button>
+      <button id="dismiss-btn">×</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
